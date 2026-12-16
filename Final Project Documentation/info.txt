@@ -1,0 +1,1 @@
+StreamPulse is a Salesforce-based OTT Content, Licensing and Royalty Management System that manages content titles, studios, licensing agreements, viewership, and royalty payments. It automates license expiry alerts, royalty processing, and provides reports and dashboards for monitoring revenue and business performance.
